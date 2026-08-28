@@ -11,6 +11,7 @@ import { InvitationMessageSection } from './components/InvitationMessageSection'
 import { ReceptionDetailsSection } from './components/ReceptionDetailsSection';
 import { VenueSection } from './components/VenueSection';
 import { LocationQrSection } from './components/LocationQrSection';
+import { LiveStreamSection } from './components/LiveStreamSection';
 import { CoupleStorySection } from './components/CoupleStorySection';
 import { CinematicPhotoSection } from './components/CinematicPhotoSection';
 import { CountdownSection } from './components/CountdownSection';
@@ -61,57 +62,47 @@ export default function App() {
         <HeroSection />
 
         {/* Invitation Message Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <InvitationMessageSection />
         </ScrollReveal>
 
         {/* Reception Details Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <ReceptionDetailsSection />
         </ScrollReveal>
 
         {/* Venue Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <VenueSection />
         </ScrollReveal>
 
-        {/* Engraved Indian Floral Motif Divider */}
-        <ScrollReveal yOffset={25} duration={0.9} amount={0.3}>
-          <FloralDivider />
-        </ScrollReveal>
-
         {/* Location QR Code Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <LocationQrSection />
         </ScrollReveal>
 
-        {/* Engraved Indian Floral Motif Divider */}
-        <ScrollReveal yOffset={25} duration={0.9} amount={0.3}>
-          <FloralDivider />
+        {/* Reception Live Streaming Section (Virtual Celebration) */}
+        <ScrollReveal yOffset={40} duration={1.1}>
+          <LiveStreamSection showToast={showToast} />
         </ScrollReveal>
 
         {/* Couple Story Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <CoupleStorySection />
         </ScrollReveal>
 
         {/* Cinematic Full-Width Photo Moment */}
-        <ScrollReveal yOffset={50} duration={1.2}>
+        <ScrollReveal yOffset={40} duration={1.2}>
           <CinematicPhotoSection />
         </ScrollReveal>
 
-        {/* Engraved Indian Floral Motif Divider */}
-        <ScrollReveal yOffset={25} duration={0.9} amount={0.3}>
-          <FloralDivider />
-        </ScrollReveal>
-
         {/* Countdown Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <CountdownSection />
         </ScrollReveal>
 
         {/* RSVP Section */}
-        <ScrollReveal yOffset={50} duration={1.1}>
+        <ScrollReveal yOffset={40} duration={1.1}>
           <RsvpSection
             onOpenRsvpModal={() => setIsRsvpOpen(true)}
             showToast={showToast}
@@ -119,7 +110,7 @@ export default function App() {
         </ScrollReveal>
 
         {/* Final Closing Section & Royal Peacock Reveal */}
-        <ScrollReveal yOffset={50} duration={1.2}>
+        <ScrollReveal yOffset={40} duration={1.2}>
           <ClosingSection />
         </ScrollReveal>
       </main>

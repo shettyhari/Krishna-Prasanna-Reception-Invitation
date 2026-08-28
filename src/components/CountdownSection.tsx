@@ -31,7 +31,7 @@ const AnimatedTimeUnit: React.FC<TimeUnitProps> = ({
   return (
     <motion.div
       whileHover={{ scale: 1.05, y: -4 }}
-      className={`relative flex flex-col items-center py-6 px-4 rounded-xl transition-all duration-300 ${
+      className={`relative flex flex-col items-center py-4 sm:py-6 px-3 sm:px-4 rounded-xl transition-all duration-300 ${
         hasBorderRight ? 'border-b sm:border-b-0 sm:border-r border-[#B8892E]/25' : ''
       } bg-[#24080F]/40 hover:bg-[#541523]/50 border border-transparent hover:border-[#B8892E]/40`}
     >
@@ -45,7 +45,7 @@ const AnimatedTimeUnit: React.FC<TimeUnitProps> = ({
       )}
 
       {/* Number with smooth entry animation */}
-      <div className="relative h-16 sm:h-20 md:h-24 flex items-center justify-center overflow-hidden">
+      <div className="relative h-14 sm:h-18 md:h-20 flex items-center justify-center overflow-hidden">
         <AnimatePresence mode="popLayout">
           <motion.span
             key={formatted}
@@ -53,14 +53,14 @@ const AnimatedTimeUnit: React.FC<TimeUnitProps> = ({
             animate={{ y: 0, opacity: 1, scale: 1 }}
             exit={{ y: -20, opacity: 0, scale: 0.9 }}
             transition={{ duration: 0.35, ease: 'easeOut' }}
-            className="font-serif-luxury text-5xl sm:text-6xl md:text-7xl font-light text-gold-gradient tracking-tight"
+            className="font-serif-luxury text-4xl sm:text-5xl md:text-6xl font-light text-gold-gradient tracking-tight"
           >
             {formatted}
           </motion.span>
         </AnimatePresence>
       </div>
 
-      <span className="font-cinzel text-xs tracking-[0.3em] uppercase text-[#E8D8B5]/80 mt-1 flex items-center gap-1">
+      <span className="font-cinzel text-[11px] sm:text-xs tracking-[0.25em] uppercase text-[#E8D8B5]/80 mt-1 flex items-center gap-1">
         {label}
         {isSeconds && <Sparkles className="w-2.5 h-2.5 text-[#D4AF37] animate-spin" style={{ animationDuration: '4s' }} />}
       </span>
@@ -118,7 +118,7 @@ export const CountdownSection: React.FC = () => {
   return (
     <section
       id="countdown-section"
-      className="relative py-28 sm:py-36 px-6 sm:px-12 md:px-20 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
     >
       {/* Background Glow with breathing animation */}
       <motion.div
@@ -135,7 +135,7 @@ export const CountdownSection: React.FC = () => {
       />
 
       {/* Decorative Outer Border */}
-      <div className="absolute inset-6 sm:inset-10 md:inset-16 border border-[#B8892E]/20 pointer-events-none">
+      <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">
         <div className="absolute inset-1.5 border border-[#B8892E]/10" />
       </div>
 
@@ -146,9 +146,9 @@ export const CountdownSection: React.FC = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="mb-3"
+          className="mb-2 sm:mb-3"
         >
-          <PeacockFeatherOrnament size={44} color="#B8892E" />
+          <PeacockFeatherOrnament size={40} color="#B8892E" />
         </motion.div>
 
         {/* Small Label */}
@@ -174,12 +174,12 @@ export const CountdownSection: React.FC = () => {
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
-            className="my-10 p-8 border border-[#B8892E]/60 bg-[#541523]/60 max-w-lg"
+            className="my-6 p-6 border border-[#B8892E]/60 bg-[#541523]/60 max-w-lg"
           >
-            <h3 className="font-serif-luxury text-3xl sm:text-4xl text-gold-gradient tracking-wide uppercase">
+            <h3 className="font-serif-luxury text-2xl sm:text-4xl text-gold-gradient tracking-wide uppercase">
               {language === 'te' ? 'వేడుక ప్రారంభమైంది' : 'The Celebration Has Begun'}
             </h3>
-            <p className="font-cinzel text-xs tracking-[0.25em] text-[#E8D8B5]/80 uppercase mt-3">
+            <p className="font-cinzel text-xs tracking-[0.25em] text-[#E8D8B5]/80 uppercase mt-2">
               {t.venueName}
             </p>
           </motion.div>
@@ -189,7 +189,7 @@ export const CountdownSection: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1.2, delay: 0.4 }}
-            className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 md:gap-8 my-10 max-w-3xl w-full"
+            className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-6 my-6 sm:my-8 max-w-2xl w-full"
           >
             <AnimatedTimeUnit value={timeLeft.days} label={t.days} hasBorderRight={true} />
             <AnimatedTimeUnit value={timeLeft.hours} label={t.hours} hasBorderRight={true} />
@@ -204,7 +204,7 @@ export const CountdownSection: React.FC = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.6 }}
-          className="font-sans-clean text-xs tracking-[0.2em] uppercase text-[#E8D8B5]/60 font-light mt-4"
+          className="font-sans-clean text-xs tracking-[0.2em] uppercase text-[#E8D8B5]/60 font-light mt-2"
         >
           {t.dateOrdinal} • {t.timeFormatted}
         </motion.p>

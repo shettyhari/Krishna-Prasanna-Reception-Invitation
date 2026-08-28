@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Volume2, VolumeX, Menu, X, Share2, Calendar, MapPin, Heart, Sparkles, Globe } from 'lucide-react';
+import { Volume2, VolumeX, Menu, X, Share2, Calendar, MapPin, Heart, Sparkles, Globe, Radio } from 'lucide-react';
 import { startRoyalAmbientSound, stopRoyalAmbientSound } from '../utils/audioSynth';
 import { shareInvitation } from '../utils/calendar';
 import { useLanguage } from '../context/LanguageContext';
@@ -174,6 +174,14 @@ export const FloatingControls: React.FC<FloatingControlsProps> = ({
               >
                 <span className="text-[9px] text-[#B8892E]">✦</span>
                 <span>{t.navReception}</span>
+              </button>
+
+              <button
+                onClick={() => scrollTo('live-stream-section')}
+                className="text-[#E8D8B5]/80 hover:text-[#D4AF37] flex items-center space-x-2.5 transition-colors py-1 cursor-pointer"
+              >
+                <Radio className="w-3 h-3 text-red-400" />
+                <span>{t.navLiveStream}</span>
               </button>
 
               <button

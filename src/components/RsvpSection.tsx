@@ -23,26 +23,26 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
   return (
     <section
       id="rsvp-section"
-      className="relative py-28 sm:py-36 px-6 sm:px-12 md:px-20 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
     >
       {/* Background Radial Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] bg-[#541523]/40 rounded-full blur-[130px] pointer-events-none" />
 
       {/* Decorative Outer Border */}
-      <div className="absolute inset-6 sm:inset-10 md:inset-16 border border-[#B8892E]/20 pointer-events-none">
+      <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">
         <div className="absolute inset-1.5 border border-[#B8892E]/10" />
       </div>
 
-      <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center">
+      <div className="relative z-10 max-w-3xl mx-auto text-center flex flex-col items-center">
         {/* Peacock Feather Accent */}
         <motion.div
           initial={{ opacity: 0, scale: 0.8 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="mb-3"
+          className="mb-2"
         >
-          <PeacockFeatherOrnament size={46} color="#B8892E" />
+          <PeacockFeatherOrnament size={40} color="#B8892E" />
         </motion.div>
 
         {/* Small Eyebrow */}
@@ -51,7 +51,7 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="mb-2"
+          className="mb-1"
         >
           <span className="font-cinzel text-xs sm:text-sm tracking-[0.35em] text-[#D4AF37] uppercase">
             {t.kindlyRespond}
@@ -64,9 +64,9 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 0.3 }}
-          className="mb-4"
+          className="mb-2 sm:mb-3"
         >
-          <h2 className="font-serif-luxury text-3xl sm:text-5xl md:text-6xl font-light text-gold-gradient tracking-wide uppercase leading-tight">
+          <h2 className="font-serif-luxury text-2xl sm:text-4xl md:text-5xl font-light text-gold-gradient tracking-wide uppercase leading-tight">
             {t.rsvpHeading}
           </h2>
         </motion.div>
@@ -80,7 +80,7 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.4 }}
-          className="font-serif-luxury italic text-xl sm:text-2xl text-[#E8D8B5]/90 font-light max-w-lg mx-auto mb-10 leading-relaxed"
+          className="font-serif-luxury italic text-base sm:text-xl text-[#E8D8B5]/90 font-light max-w-md mx-auto my-3 sm:my-4 leading-relaxed"
         >
           &ldquo;{t.rsvpVerse}&rdquo;
         </motion.p>
@@ -91,13 +91,13 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 0.5 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full max-w-md mb-12"
+          className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-md mb-6"
         >
           {/* Main RSVP Button */}
           <button
             id="rsvp-modal-trigger-btn"
             onClick={onOpenRsvpModal}
-            className="btn-gold-luxury w-full sm:w-auto px-8 py-3.5 bg-transparent hover:bg-[#B8892E] hover:text-[#3B0D18] border border-[#B8892E] text-gold-gradient rounded-full font-cinzel text-[11px] tracking-[0.3em] uppercase transition-all duration-300 cursor-pointer flex items-center justify-center space-x-2.5 shadow-lg"
+            className="btn-gold-luxury w-full sm:w-auto px-7 py-3 bg-transparent hover:bg-[#B8892E] hover:text-[#3B0D18] border border-[#B8892E] text-gold-gradient rounded-full font-cinzel text-[10px] sm:text-[11px] tracking-[0.25em] uppercase transition-all duration-300 cursor-pointer flex items-center justify-center space-x-2 shadow-lg"
           >
             <Heart className="w-3.5 h-3.5 text-current" />
             <span>{t.confirmRsvp}</span>
@@ -107,7 +107,7 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           <button
             id="confirm-presence-btn"
             onClick={onOpenRsvpModal}
-            className="btn-gold-luxury w-full sm:w-auto px-8 py-3.5 bg-transparent hover:bg-[#541523]/60 border border-[#B8892E]/60 hover:border-[#B8892E] text-[#E8D8B5] rounded-full font-cinzel text-[11px] tracking-[0.3em] uppercase transition-all duration-300 cursor-pointer flex items-center justify-center space-x-2.5 shadow-md"
+            className="btn-gold-luxury w-full sm:w-auto px-7 py-3 bg-transparent hover:bg-[#541523]/60 border border-[#B8892E]/60 hover:border-[#B8892E] text-[#E8D8B5] rounded-full font-cinzel text-[10px] sm:text-[11px] tracking-[0.25em] uppercase transition-all duration-300 cursor-pointer flex items-center justify-center space-x-2 shadow-md"
           >
             <Check className="w-3.5 h-3.5 text-[#D4AF37]" />
             <span>{t.confirmPresence}</span>
@@ -120,7 +120,7 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.7 }}
-          className="flex flex-wrap items-center justify-center gap-4 pt-6 border-t border-[#B8892E]/20 w-full max-w-lg"
+          className="flex flex-wrap items-center justify-center gap-3 pt-4 border-t border-[#B8892E]/20 w-full max-w-lg"
         >
           {/* Add to Calendar Menu / Dropdown */}
           <div className="relative">

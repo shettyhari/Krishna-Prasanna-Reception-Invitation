@@ -10,7 +10,7 @@ export const HeroSection: React.FC = () => {
   return (
     <section
       id="hero-section"
-      className="relative min-h-screen flex flex-col items-center justify-center pt-24 pb-20 px-6 sm:px-12 md:px-16 bg-burgundy-royal overflow-hidden"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal overflow-hidden"
     >
       {/* Subtle Ambient Radial Glow with breathing pulse */}
       <motion.div
@@ -65,7 +65,7 @@ export const HeroSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="flex items-center space-x-3 mb-6"
+          className="flex items-center space-x-3 mb-3 sm:mb-4"
         >
           <span className="h-[1px] w-8 sm:w-12 bg-gradient-to-r from-transparent to-[#B8892E]" />
           <span className="font-cinzel text-xs sm:text-sm tracking-[0.35em] text-[#D4AF37] uppercase flex items-center gap-1.5">
@@ -87,19 +87,19 @@ export const HeroSection: React.FC = () => {
           style={{
             animation: 'slowFloat 5s ease-in-out infinite'
           }}
-          className="mb-4"
+          className="mb-2 sm:mb-3"
         >
-          <PeacockFeatherOrnament size={54} color="#B8892E" />
+          <PeacockFeatherOrnament size={46} color="#B8892E" />
         </motion.div>
 
         {/* Main Couple Names with staggered smooth entrance */}
-        <div className="space-y-1 sm:space-y-2 mb-4 w-full">
+        <div className="space-y-0.5 sm:space-y-1 mb-2 sm:mb-3 w-full">
           <motion.h1
             initial={{ opacity: 0, y: 25 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1.2, delay: 0.3 }}
-            className="font-serif-luxury text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light text-gold-gradient tracking-wide leading-tight"
+            className="font-serif-luxury text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-gold-gradient tracking-wide leading-tight"
           >
             {t.groomName}
           </motion.h1>
@@ -109,9 +109,9 @@ export const HeroSection: React.FC = () => {
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 1, delay: 0.45 }}
-            className="flex items-center justify-center my-1"
+            className="flex items-center justify-center my-0.5"
           >
-            <span className="font-serif-luxury italic text-2xl sm:text-3xl md:text-4xl text-[#E8D8B5]/85 font-normal px-4">
+            <span className="font-serif-luxury italic text-xl sm:text-2xl md:text-3xl text-[#E8D8B5]/85 font-normal px-3">
               &amp;
             </span>
           </motion.div>
@@ -121,7 +121,7 @@ export const HeroSection: React.FC = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 1.2, delay: 0.6 }}
-            className="font-serif-luxury text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-light text-gold-gradient tracking-wide leading-tight"
+            className="font-serif-luxury text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-light text-gold-gradient tracking-wide leading-tight"
           >
             {t.brideName}
           </motion.h1>
@@ -133,9 +133,9 @@ export const HeroSection: React.FC = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.7 }}
-          className="mb-6"
+          className="mb-3 sm:mb-4"
         >
-          <span className="font-cinzel text-sm sm:text-base md:text-lg tracking-[0.4em] uppercase text-[#E8D8B5]/90">
+          <span className="font-cinzel text-xs sm:text-sm md:text-base tracking-[0.35em] uppercase text-[#E8D8B5]/90">
             {t.subEventTitle}
           </span>
         </motion.div>
@@ -150,10 +150,10 @@ export const HeroSection: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 1.3, delay: 0.8 }}
           whileHover={{ scale: 1.015 }}
-          className="relative mt-8 mb-12 w-full max-w-2xl transition-transform duration-500"
+          className="relative mt-4 sm:mt-6 mb-5 sm:mb-7 w-full max-w-xl transition-transform duration-500"
         >
           {/* Outer Gold Ornamental Frame */}
-          <div className="relative p-3 sm:p-4 bg-[#24080F]/90 border border-[#B8892E]/40 shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
+          <div className="relative p-2.5 sm:p-3.5 bg-[#24080F]/90 border border-[#B8892E]/40 shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
             {/* 4 Delicate Corner Accents */}
             <div className="absolute top-2 left-2 w-3 h-3 border-t border-l border-[#D4AF37]" />
             <div className="absolute top-2 right-2 w-3 h-3 border-t border-r border-[#D4AF37]" />
@@ -161,7 +161,7 @@ export const HeroSection: React.FC = () => {
             <div className="absolute bottom-2 right-2 w-3 h-3 border-b border-r border-[#D4AF37]" />
 
             {/* Cinematic Portrait Canvas */}
-            <div className="relative aspect-[16/10] sm:aspect-[16/9] w-full overflow-hidden bg-gradient-to-b from-[#541523]/40 via-[#3B0D18]/80 to-[#20060D] flex items-center justify-center group">
+            <div className="relative aspect-[16/8] sm:aspect-[16/9] w-full overflow-hidden bg-gradient-to-b from-[#541523]/40 via-[#3B0D18]/80 to-[#20060D] flex items-center justify-center group">
               {/* Refined Indian Architectural Arch & Paisley Backdrop Artwork */}
               <div className="absolute inset-0 opacity-25 bg-[radial-gradient(#B8892E_1px,transparent_1px)] [background-size:20px_20px]" />
               
@@ -200,14 +200,14 @@ export const HeroSection: React.FC = () => {
               </svg>
 
               {/* Editorial Text Overlay inside Portrait Frame */}
-              <div className="relative z-10 text-center px-6 py-8">
-                <span className="font-cinzel text-xs tracking-[0.3em] text-[#D4AF37]/90 uppercase block mb-2">
+              <div className="relative z-10 text-center px-4 py-4 sm:py-6">
+                <span className="font-cinzel text-[11px] sm:text-xs tracking-[0.3em] text-[#D4AF37]/90 uppercase block mb-1">
                   {t.subEventTitle}
                 </span>
-                <p className="font-serif-luxury italic text-2xl sm:text-3xl md:text-4xl text-[#F7F0E5] font-light">
+                <p className="font-serif-luxury italic text-xl sm:text-2xl md:text-3xl text-[#F7F0E5] font-light">
                   {t.portraitCaption}
                 </p>
-                <div className="mt-4 flex items-center justify-center space-x-2 text-[#E8D8B5]/70 text-xs font-sans-clean tracking-[0.2em] uppercase">
+                <div className="mt-2.5 flex items-center justify-center space-x-2 text-[#E8D8B5]/70 text-[11px] sm:text-xs font-sans-clean tracking-[0.2em] uppercase">
                   <span>30.08.2026</span>
                   <span>•</span>
                   <span>{t.venueName}</span>
@@ -223,46 +223,46 @@ export const HeroSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.9 }}
-          className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8 max-w-3xl w-full pt-6 border-t border-[#B8892E]/20"
+          className="grid grid-cols-3 gap-2 sm:gap-6 max-w-2xl w-full pt-3 sm:pt-4 border-t border-[#B8892E]/20"
         >
           {/* Date */}
           <motion.div
-            whileHover={{ y: -3 }}
-            className="flex flex-col items-center p-3 rounded-lg hover:bg-[#541523]/30 transition-colors"
+            whileHover={{ y: -2 }}
+            className="flex flex-col items-center p-2 rounded-lg hover:bg-[#541523]/30 transition-colors"
           >
-            <Calendar className="w-4 h-4 text-[#D4AF37] mb-2" />
-            <span className="font-cinzel text-[11px] tracking-[0.25em] text-[#E8D8B5]/70 uppercase mb-1">
+            <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D4AF37] mb-1 sm:mb-2" />
+            <span className="font-cinzel text-[9px] sm:text-[11px] tracking-[0.2em] text-[#E8D8B5]/70 uppercase mb-0.5">
               {t.dateLabel}
             </span>
-            <span className="font-serif-luxury text-lg text-[#F7F0E5] font-medium">
+            <span className="font-serif-luxury text-sm sm:text-base md:text-lg text-[#F7F0E5] font-medium text-center">
               {t.dateOrdinal}
             </span>
           </motion.div>
 
           {/* Time (Exact: From 6:00 PM onwards) */}
           <motion.div
-            whileHover={{ y: -3 }}
-            className="flex flex-col items-center p-3 rounded-lg hover:bg-[#541523]/30 transition-colors"
+            whileHover={{ y: -2 }}
+            className="flex flex-col items-center p-2 rounded-lg hover:bg-[#541523]/30 transition-colors"
           >
-            <Clock className="w-4 h-4 text-[#D4AF37] mb-2" />
-            <span className="font-cinzel text-[11px] tracking-[0.25em] text-[#E8D8B5]/70 uppercase mb-1">
+            <Clock className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D4AF37] mb-1 sm:mb-2" />
+            <span className="font-cinzel text-[9px] sm:text-[11px] tracking-[0.2em] text-[#E8D8B5]/70 uppercase mb-0.5">
               {t.timingLabel}
             </span>
-            <span className="font-serif-luxury text-lg text-[#F7F0E5] font-medium">
+            <span className="font-serif-luxury text-sm sm:text-base md:text-lg text-[#F7F0E5] font-medium text-center">
               {t.timeFormatted}
             </span>
           </motion.div>
 
           {/* Venue */}
           <motion.div
-            whileHover={{ y: -3 }}
-            className="flex flex-col items-center p-3 rounded-lg hover:bg-[#541523]/30 transition-colors"
+            whileHover={{ y: -2 }}
+            className="flex flex-col items-center p-2 rounded-lg hover:bg-[#541523]/30 transition-colors"
           >
-            <MapPin className="w-4 h-4 text-[#D4AF37] mb-2" />
-            <span className="font-cinzel text-[11px] tracking-[0.25em] text-[#E8D8B5]/70 uppercase mb-1">
+            <MapPin className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#D4AF37] mb-1 sm:mb-2" />
+            <span className="font-cinzel text-[9px] sm:text-[11px] tracking-[0.2em] text-[#E8D8B5]/70 uppercase mb-0.5">
               {t.locationLabel}
             </span>
-            <span className="font-serif-luxury text-lg text-[#F7F0E5] font-medium">
+            <span className="font-serif-luxury text-sm sm:text-base md:text-lg text-[#F7F0E5] font-medium text-center">
               {t.venueName}
             </span>
           </motion.div>

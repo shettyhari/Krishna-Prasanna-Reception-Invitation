@@ -10,10 +10,10 @@ export const CoupleStorySection: React.FC = () => {
   return (
     <section
       id="story-section"
-      className="relative py-28 sm:py-36 px-6 sm:px-12 md:px-20 bg-[#340C15] text-[#F7F0E5] overflow-hidden border-t border-b border-[#B8892E]/15"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-16 bg-[#340C15] text-[#F7F0E5] overflow-hidden border-t border-b border-[#B8892E]/15"
     >
       {/* Delicate Outer Inset Line */}
-      <div className="absolute inset-6 sm:inset-10 md:inset-16 border border-[#B8892E]/20 pointer-events-none">
+      <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">
         <div className="absolute inset-1.5 border border-[#B8892E]/10" />
       </div>
 
@@ -24,10 +24,10 @@ export const CoupleStorySection: React.FC = () => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1 }}
-          className="mb-4"
+          className="mb-2 sm:mb-3"
         >
-          <div className="w-10 h-10 rounded-full border border-[#B8892E]/40 flex items-center justify-center text-[#B8892E]">
-            <Heart className="w-4 h-4 text-[#D4AF37]" />
+          <div className="w-9 h-9 rounded-full border border-[#B8892E]/40 flex items-center justify-center text-[#B8892E]">
+            <Heart className="w-3.5 h-3.5 text-[#D4AF37]" />
           </div>
         </motion.div>
 
@@ -37,9 +37,9 @@ export const CoupleStorySection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.2 }}
-          className="mb-4"
+          className="mb-2 sm:mb-3"
         >
-          <h2 className="font-cinzel text-lg sm:text-2xl md:text-3xl tracking-[0.3em] uppercase text-gold-gradient">
+          <h2 className="font-cinzel text-base sm:text-2xl md:text-3xl tracking-[0.3em] uppercase text-gold-gradient">
             {t.storyTitle}
           </h2>
         </motion.div>
@@ -53,9 +53,9 @@ export const CoupleStorySection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 0.4 }}
-          className="my-8 max-w-2xl space-y-4"
+          className="my-5 sm:my-7 max-w-2xl space-y-3"
         >
-          <p className="font-serif-luxury text-xl sm:text-2xl md:text-3xl text-[#E8D8B5]/90 font-light leading-relaxed italic">
+          <p className="font-serif-luxury text-lg sm:text-2xl md:text-3xl text-[#E8D8B5]/90 font-light leading-relaxed italic">
             &ldquo;{t.storyQuote}&rdquo;
           </p>
         </motion.div>
@@ -66,7 +66,7 @@ export const CoupleStorySection: React.FC = () => {
           whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.6 }}
-          className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 font-cinzel text-sm sm:text-base tracking-[0.3em] uppercase text-[#B8892E] pt-4 border-t border-[#B8892E]/20 max-w-lg w-full"
+          className="flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 font-cinzel text-xs sm:text-base tracking-[0.3em] uppercase text-[#B8892E] pt-3 sm:pt-4 border-t border-[#B8892E]/20 max-w-lg w-full"
         >
           <span>{t.groomName}</span>
           <span className="text-xs text-[#D4AF37]/70">✕</span>

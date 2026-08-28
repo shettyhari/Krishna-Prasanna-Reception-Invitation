@@ -70,6 +70,14 @@ export const weddingConfig: WeddingData = {
     audioSrc: '/assets/music.mp3' // If mp3 not present, our Web Audio royal Indian ambient synthesizer takes over automatically!
   },
 
+  // Live Streaming Configuration
+  liveStreamConfig: {
+    enabled: true,
+    streamUrl: 'https://www.youtube.com',
+    youtubeVideoId: '',
+    broadcastTime: 'Sunday, 30 August 2026 • From 6:00 PM IST'
+  },
+
   // Assets (Clearly structured placeholders with high-end luxury editorial art)
   assets: {
     heroImage: '/assets/hero.jpg',

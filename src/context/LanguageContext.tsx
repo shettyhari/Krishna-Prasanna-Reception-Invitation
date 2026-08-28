@@ -57,6 +57,20 @@ export interface Translations {
   openMapsBtn: string;
   getDirections: string;
 
+  // Reception Live Streaming
+  liveStreamTag: string;
+  liveStreamTitle: string;
+  liveStreamSub: string;
+  liveScheduledStatus: string;
+  liveTimingText: string;
+  watchOnYouTube: string;
+  copyLiveLink: string;
+  streamReminder: string;
+  streamQuality: string;
+  streamBlessings: string;
+  streamPlayerPlaceholder: string;
+  navLiveStream: string;
+
   // Couple Story & Cinematic Moments
   twoHearts: string;
   storyTitle: string;
@@ -187,6 +201,19 @@ export const translations: Record<Language, Translations> = {
     openMapsBtn: 'Open in Maps App',
     getDirections: 'Get Turn-by-Turn GPS Directions',
 
+    liveStreamTag: 'Virtual Celebration',
+    liveStreamTitle: 'Reception Live Stream',
+    liveStreamSub: 'Join us virtually and celebrate our special evening from anywhere in the world.',
+    liveScheduledStatus: 'Live Broadcast Stream',
+    liveTimingText: 'Sunday, 30 August 2026 • 6:00 PM IST (GMT +5:30)',
+    watchOnYouTube: 'Watch on YouTube',
+    copyLiveLink: 'Copy Stream Link',
+    streamReminder: 'Add Stream to Calendar',
+    streamQuality: 'High Definition 1080p Multi-Cam Broadcast',
+    streamBlessings: 'Live Virtual Wishes & Digital Blessings',
+    streamPlayerPlaceholder: 'The reception live broadcast will stream directly here on Sunday, 30th August 2026 at 6:00 PM IST.',
+    navLiveStream: 'Live Stream',
+
     twoHearts: 'Two Hearts. One Beautiful Journey.',
     storyTitle: 'Two Hearts. One Beautiful Journey.',
     storyQuote:
@@ -310,6 +337,19 @@ export const translations: Record<Language, Translations> = {
     scanNavigate: 'స్కాన్ చేసి చేరుకోండి',
     openMapsBtn: 'మ్యాప్స్ యాప్‌లో తెరవండి',
     getDirections: 'రూట్ మరియు లైవ్ జీపీఎస్ మార్గం',
+
+    liveStreamTag: 'ప్రత్యక్ష ప్రసారం (వర్చువల్ వేడుక)',
+    liveStreamTitle: 'వివాహ విందు లైవ్ స్ట్రీమింగ్',
+    liveStreamSub: 'మీరు ప్రపంచంలో ఎక్కడున్నా, మా వివాహ విందు వేడుకను ప్రత్యక్షంగా వీక్షించండి.',
+    liveScheduledStatus: 'ప్రత్యక్ష ప్రసార వేదిక',
+    liveTimingText: 'ఆదివారం, 30 ఆగస్టు 2026 • సాయంత్రం 6:00 గంటలకు (IST)',
+    watchOnYouTube: 'యూట్యూబ్‌లో వీక్షించండి',
+    copyLiveLink: 'స్ట్రీమ్ లింక్ కాపీ చేయండి',
+    streamReminder: 'క్యాలెండర్‌లో రిమైండర్ ఉంచండి',
+    streamQuality: 'హై డెఫినిషన్ 1080p మల్టీ-కెమెరా కవరేజ్',
+    streamBlessings: 'ప్రత్యక్ష సందేశాలు మరియు శుభాకాంక్షలు',
+    streamPlayerPlaceholder: '30 ఆగస్టు 2026 సాయంత్రం 6:00 గంటల నుండి వివాహ విందు వేడుక ఇక్కడ ప్రత్యక్ష ప్రసారం అవుతుంది.',
+    navLiveStream: 'లైవ్ స్ట్రీమింగ్',
 
     twoHearts: 'రెండు హృదయాలు. ఒక మధుర ప్రయాణం.',
     storyTitle: 'రెండు హృదయాలు. ఒక మధుర ప్రయాణం.',

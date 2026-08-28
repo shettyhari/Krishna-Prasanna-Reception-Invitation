@@ -11,7 +11,7 @@ export const ReceptionDetailsSection: React.FC = () => {
   return (
     <section
       id="celebration-section"
-      className="relative py-28 sm:py-36 px-6 sm:px-12 md:px-20 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-10 sm:py-16 px-4 sm:px-8 md:px-16 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
     >
       {/* Background Radial Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#541523]/40 rounded-full blur-[120px] pointer-events-none" />

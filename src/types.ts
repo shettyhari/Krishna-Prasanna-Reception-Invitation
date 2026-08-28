@@ -31,6 +31,12 @@ export interface WeddingData {
     enabled: boolean;
     audioSrc?: string; // Optional external audio file
   };
+  liveStreamConfig?: {
+    enabled: boolean;
+    streamUrl: string;
+    youtubeVideoId?: string;
+    broadcastTime: string;
+  };
   assets: {
     heroImage: string;
     cinematicMomentImage: string;

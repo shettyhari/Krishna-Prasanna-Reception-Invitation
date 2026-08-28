@@ -9,7 +9,7 @@ export const CinematicPhotoSection: React.FC = () => {
   return (
     <section
       id="cinematic-moment-section"
-      className="relative min-h-[70vh] sm:min-h-[85vh] flex items-center justify-center py-24 px-6 sm:px-12 bg-black overflow-hidden"
+      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-black overflow-hidden"
     >
       {/* Background Image / Ambient Cinematic Layer with Slow Zoom */}
       <div className="absolute inset-0 overflow-hidden">
