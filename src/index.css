@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-cinzel: "Cinzel", Georgia, serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-burgundy-deep: #3B0D18;
+  --color-burgundy-rich: #541523;
+  --color-burgundy-dark: #20060D;
+  --color-burgundy-panel: #340C15;
+  --color-ivory: #F7F0E5;
+  --color-ivory-light: #FAF6EE;
+  --color-champagne: #E8D8B5;
+  --color-gold-antique: #B8892E;
+  --color-gold-light: #D4AF37;
+  --color-gold-deep: #8E651D;
+  --color-teal-peacock: #245C5A;
+}
+
+/* Custom Typography Utility Classes */
+.font-cinzel {
+  font-family: var(--font-cinzel);
+}
+
+.font-serif-luxury {
+  font-family: var(--font-serif);
+}
+
+.font-sans-clean {
+  font-family: var(--font-sans);
+}
+
+.tracking-widest-plus {
+  letter-spacing: 0.3em;
+}
+
+.tracking-widest-extra {
+  letter-spacing: 0.4em;
+}
+
+/* Sophisticated Dark Theme Base Classes */
+.gold-border {
+  border: 1px solid #B8892E;
+}
+
+.gold-text {
+  color: #B8892E;
+}
+
+.gold-bg {
+  background-color: #B8892E;
+}
+
+.line-ornament {
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #B8892E, transparent);
+}
+
+.ivory-glass {
+  background: rgba(247, 240, 229, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Gold Text Gradient - High luxury foil look */
+.text-gold-gradient {
+  background: linear-gradient(135deg, #ECCF8D 0%, #C89943 40%, #E7C986 70%, #9F7224 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gold-subtle {
+  background: linear-gradient(135deg, #F0DBA5 0%, #D4AF37 50%, #B8892E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-burgundy-gradient {
+  background: linear-gradient(135deg, #F7F0E5 0%, #E8D8B5 70%, #B8892E 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Sophisticated Dark Royal Textures */
+.bg-burgundy-royal {
+  background-color: #3B0D18;
+  background-image: 
+    radial-gradient(ellipse at top, rgba(84, 21, 35, 0.5) 0%, rgba(32, 6, 13, 0.95) 100%),
+    radial-gradient(circle at 50% 50%, rgba(184, 137, 46, 0.03) 0%, transparent 60%);
+}
+
+.bg-burgundy-card {
+  background-color: #340C15;
+  background-image: 
+    radial-gradient(ellipse at center, rgba(84, 21, 35, 0.4) 0%, rgba(36, 8, 15, 0.9) 100%);
+}
+
+.bg-ivory-royal {
+  background-color: #340C15;
+  background-image: 
+    radial-gradient(circle at 50% 0%, rgba(84, 21, 35, 0.6) 0%, transparent 70%),
+    radial-gradient(circle at 100% 100%, rgba(184, 137, 46, 0.04) 0%, transparent 60%);
+}
+
+/* Subtle Gold Borders & Linework */
+.border-gold-subtle {
+  border-color: rgba(184, 137, 46, 0.35);
+}
+
+.border-gold-fine {
+  border-color: rgba(184, 137, 46, 0.2);
+}
+
+/* Luxury button hover shimmer & pill styles */
+.btn-gold-luxury {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-luxury::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(
+    60deg,
+    transparent,
+    rgba(212, 175, 55, 0.15),
+    transparent
+  );
+  transform: rotate(30deg) translateX(-100%);
+  transition: transform 0.8s ease;
+}
+
+.btn-gold-luxury:hover::after {
+  transform: rotate(30deg) translateX(100%);
+}
+
+.btn-gold-pill {
+  border: 1px solid #B8892E;
+  border-radius: 9999px;
+  font-family: var(--font-cinzel);
+  text-transform: uppercase;
+  letter-spacing: 0.3em;
+  font-size: 11px;
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-gold-pill:hover {
+  background-color: #B8892E;
+  color: #3B0D18;
+}
+
+/* Keyframes for slow ambient elements */
+@keyframes slowPulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.03); }
+}
+
+.animate-slow-pulse {
+  animation: slowPulse 6s ease-in-out infinite;
+}
+
+@keyframes gentleFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+.animate-gentle-float {
+  animation: gentleFloat 5s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #20060D;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(184, 137, 46, 0.4);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(184, 137, 46, 0.7);
+}
