@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { weddingConfig } from '../config/weddingData';
 import { LuxuryDivider, RoyalMonogramSeal } from './Ornaments';
+import { AmbientGlow } from './AmbientGlow';
 import { Sparkles, Calendar, Clock } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -11,10 +12,10 @@ export const ReceptionDetailsSection: React.FC = () => {
   return (
     <section
       id="celebration-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-10 sm:py-16 px-4 sm:px-8 md:px-16 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 px-4 sm:px-8 md:px-16 bg-burgundy-royal text-[#F7F0E5] overflow-x-hidden overflow-y-auto"
     >
-      {/* Background Radial Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#541523]/40 rounded-full blur-[120px] pointer-events-none" />
+      {/* Background Radial Glow with breathing animation */}
+      <AmbientGlow size={600} />
 
       {/* Decorative Outer Border */}
       <div className="absolute inset-6 sm:inset-10 md:inset-16 border border-[#B8892E]/20 pointer-events-none">

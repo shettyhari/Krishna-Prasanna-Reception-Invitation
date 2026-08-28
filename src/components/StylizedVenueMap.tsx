@@ -138,7 +138,7 @@ export const StylizedVenueMap: React.FC = () => {
         </div>
 
         {/* Stylized Vector Map Stage */}
-        <div className="relative aspect-[16/10] sm:aspect-[16/9] w-full rounded-lg overflow-hidden bg-[#120207] border border-[#B8892E]/30 cursor-crosshair">
+        <div className="relative aspect-[16/9] sm:aspect-[16/6] w-full rounded-lg overflow-hidden bg-[#120207] border border-[#B8892E]/30 cursor-crosshair">
           {/* Zoomable Inner Canvas Container */}
           <motion.div
             animate={{ scale: zoomLevel }}
@@ -311,7 +311,7 @@ export const StylizedVenueMap: React.FC = () => {
         </div>
 
         {/* Location Details Reveal Box (Dynamically updates on marker hover / selection) */}
-        <div className="mt-3 sm:mt-4 p-3.5 sm:p-4 rounded-lg bg-[#140207] border border-[#B8892E]/40 text-left relative overflow-hidden transition-all duration-300">
+        <div className="mt-2 sm:mt-2.5 p-2.5 sm:p-3 rounded-lg bg-[#140207] border border-[#B8892E]/40 text-left relative overflow-hidden transition-all duration-300">
           {/* Subtle Ambient Radial Highlight */}
           <div className="absolute -right-8 -bottom-8 w-32 h-32 bg-[#541523]/40 rounded-full blur-2xl pointer-events-none" />
 

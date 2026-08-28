@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { PeacockFeatherOrnament, LuxuryDivider } from './Ornaments';
+import { AmbientGlow } from './AmbientGlow';
 import { useLanguage } from '../context/LanguageContext';
 
 export const InvitationMessageSection: React.FC = () => {
@@ -9,8 +10,11 @@ export const InvitationMessageSection: React.FC = () => {
   return (
     <section
       id="invitation-message-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-10 sm:py-16 px-4 sm:px-8 md:px-16 bg-[#340C15] text-[#F7F0E5] overflow-hidden border-t border-b border-[#B8892E]/15"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 px-4 sm:px-8 md:px-16 bg-[#340C15] text-[#F7F0E5] overflow-x-hidden overflow-y-auto border-t border-b border-[#B8892E]/15"
     >
+      {/* Background Radial Glow with breathing animation */}
+      <AmbientGlow size={560} duration={9} />
+
       {/* Background Subtle Peacock Silhouette */}
       <div className="absolute top-0 right-0 w-96 h-96 opacity-[0.04] pointer-events-none">
         <svg viewBox="0 0 400 400" fill="none" className="w-full h-full">

@@ -23,7 +23,7 @@ export const RsvpSection: React.FC<RsvpSectionProps> = ({ onOpenRsvpModal, showT
   return (
     <section
       id="rsvp-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-4 sm:py-8 md:py-10 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-x-hidden overflow-y-auto"
     >
       {/* Background Radial Ambient Glow */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[650px] bg-[#541523]/40 rounded-full blur-[130px] pointer-events-none" />

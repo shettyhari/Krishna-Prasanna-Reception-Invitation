@@ -47,7 +47,7 @@ export const LiveStreamSection: React.FC<LiveStreamSectionProps> = ({ showToast 
   return (
     <section
       id="live-stream-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start py-8 sm:py-12 md:py-14 px-4 sm:px-6 md:px-12 flex flex-col items-center justify-center text-center overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start py-3 sm:py-5 md:py-6 px-4 sm:px-6 md:px-12 flex flex-col items-center justify-center text-center overflow-x-hidden overflow-y-auto"
     >
       {/* Background Ambience Layer */}
       <div className="absolute inset-0 bg-radial-vignette opacity-85 pointer-events-none" />
@@ -59,7 +59,7 @@ export const LiveStreamSection: React.FC<LiveStreamSectionProps> = ({ showToast 
       </div>
 
       {/* Section Header */}
-      <div className="relative z-10 max-w-3xl mx-auto mb-4 sm:mb-6">
+      <div className="relative z-10 max-w-3xl mx-auto mb-2 sm:mb-3">
         <motion.div
           initial={{ opacity: 0, y: 15 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -100,7 +100,7 @@ export const LiveStreamSection: React.FC<LiveStreamSectionProps> = ({ showToast 
         whileInView={{ opacity: 1, scale: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 1, delay: 0.2 }}
-        className="relative z-10 w-full max-w-3xl mx-auto bg-[#24060E]/90 border-2 border-[#B8892E]/60 p-3 sm:p-5 shadow-2xl backdrop-blur-md"
+        className="relative z-10 w-full max-w-3xl mx-auto bg-[#24060E]/90 border-2 border-[#B8892E]/60 p-2.5 sm:p-3.5 shadow-2xl backdrop-blur-md"
       >
         {/* Luxury Gold Corner Ornaments */}
         <CornerOrnament position="top-left" size={28} />
@@ -198,7 +198,7 @@ export const LiveStreamSection: React.FC<LiveStreamSectionProps> = ({ showToast 
         </div>
 
         {/* Live Stream Action Buttons */}
-        <div className="mt-3 sm:mt-4 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3">
+        <div className="mt-2 sm:mt-3 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-3">
           {/* Watch on YouTube / External Stream */}
           <a
             href={streamUrl}
@@ -242,7 +242,7 @@ export const LiveStreamSection: React.FC<LiveStreamSectionProps> = ({ showToast 
         </div>
 
         {/* Highlight Metadata Badges (3-column layout) */}
-        <div className="mt-4 pt-3 border-t border-[#B8892E]/25 grid grid-cols-3 gap-2 sm:gap-3 text-center font-cinzel text-[9px] sm:text-[10px] tracking-wider text-[#E8D8B5]/80">
+        <div className="mt-2.5 pt-2.5 border-t border-[#B8892E]/25 grid grid-cols-3 gap-2 sm:gap-3 text-center font-cinzel text-[9px] sm:text-[10px] tracking-wider text-[#E8D8B5]/80">
           <div className="flex flex-col items-center justify-center p-2 rounded bg-[#18040A]/60 border border-[#B8892E]/20">
             <Radio className="w-3.5 h-3.5 text-[#D4AF37] mb-1" />
             <span className="text-[#D4AF37] font-semibold uppercase">{t.streamQuality}</span>

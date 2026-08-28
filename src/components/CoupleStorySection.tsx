@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { LuxuryDivider } from './Ornaments';
+import { AmbientGlow } from './AmbientGlow';
 import { Heart } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -10,8 +11,11 @@ export const CoupleStorySection: React.FC = () => {
   return (
     <section
       id="story-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-16 bg-[#340C15] text-[#F7F0E5] overflow-hidden border-t border-b border-[#B8892E]/15"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-6 sm:py-10 md:py-12 px-4 sm:px-8 md:px-16 bg-[#340C15] text-[#F7F0E5] overflow-x-hidden overflow-y-auto border-t border-b border-[#B8892E]/15"
     >
+      {/* Background Radial Glow with breathing animation */}
+      <AmbientGlow size={520} duration={9} />
+
       {/* Delicate Outer Inset Line */}
       <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">
         <div className="absolute inset-1.5 border border-[#B8892E]/10" />

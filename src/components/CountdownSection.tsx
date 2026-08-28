@@ -118,7 +118,7 @@ export const CountdownSection: React.FC = () => {
   return (
     <section
       id="countdown-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-6 sm:py-10 md:py-12 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-x-hidden overflow-y-auto"
     >
       {/* Background Glow with breathing animation */}
       <motion.div

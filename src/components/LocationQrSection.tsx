@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { QRCodeSVG } from 'qrcode.react';
 import { weddingConfig } from '../config/weddingData';
 import { PeacockFeatherOrnament, CornerOrnament, LuxuryDivider } from './Ornaments';
+import { AmbientGlow } from './AmbientGlow';
 import { QrCode } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 
@@ -12,10 +13,10 @@ export const LocationQrSection: React.FC = () => {
   return (
     <section
       id="qr-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-6 sm:py-10 md:py-12 px-4 sm:px-8 md:px-12 bg-burgundy-royal text-[#F7F0E5] overflow-x-hidden overflow-y-auto"
     >
-      {/* Background Subtle Radial Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#541523]/35 rounded-full blur-[100px] pointer-events-none" />
+      {/* Background Subtle Radial Glow with breathing animation */}
+      <AmbientGlow size={500} color="rgba(84, 21, 35, 0.35)" duration={7} />
 
       {/* Outer Border */}
       <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">

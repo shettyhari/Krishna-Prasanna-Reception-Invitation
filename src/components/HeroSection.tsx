@@ -10,7 +10,7 @@ export const HeroSection: React.FC = () => {
   return (
     <section
       id="hero-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-burgundy-royal overflow-hidden"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-4 sm:py-6 md:py-8 px-4 sm:px-8 md:px-12 bg-burgundy-royal overflow-x-hidden overflow-y-auto"
     >
       {/* Subtle Ambient Radial Glow with breathing pulse */}
       <motion.div
@@ -150,7 +150,7 @@ export const HeroSection: React.FC = () => {
           viewport={{ once: true }}
           transition={{ duration: 1.3, delay: 0.8 }}
           whileHover={{ scale: 1.015 }}
-          className="relative mt-4 sm:mt-6 mb-5 sm:mb-7 w-full max-w-xl transition-transform duration-500"
+          className="relative mt-2 sm:mt-3 mb-3 sm:mb-4 w-full max-w-xl transition-transform duration-500"
         >
           {/* Outer Gold Ornamental Frame */}
           <div className="relative p-2.5 sm:p-3.5 bg-[#24080F]/90 border border-[#B8892E]/40 shadow-[0_20px_50px_rgba(0,0,0,0.6)]">
@@ -161,7 +161,7 @@ export const HeroSection: React.FC = () => {
             <div className="absolute bottom-2 right-2 w-3 h-3 border-b border-r border-[#D4AF37]" />
 
             {/* Cinematic Portrait Canvas */}
-            <div className="relative aspect-[16/8] sm:aspect-[16/9] w-full overflow-hidden bg-gradient-to-b from-[#541523]/40 via-[#3B0D18]/80 to-[#20060D] flex items-center justify-center group">
+            <div className="relative aspect-[16/8] sm:aspect-[16/7] w-full overflow-hidden bg-gradient-to-b from-[#541523]/40 via-[#3B0D18]/80 to-[#20060D] flex items-center justify-center group">
               {/* Refined Indian Architectural Arch & Paisley Backdrop Artwork */}
               <div className="absolute inset-0 opacity-25 bg-[radial-gradient(#B8892E_1px,transparent_1px)] [background-size:20px_20px]" />
               
@@ -223,7 +223,7 @@ export const HeroSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1, delay: 0.9 }}
-          className="grid grid-cols-3 gap-2 sm:gap-6 max-w-2xl w-full pt-3 sm:pt-4 border-t border-[#B8892E]/20"
+          className="grid grid-cols-3 gap-2 sm:gap-6 max-w-2xl w-full pt-2 sm:pt-3 border-t border-[#B8892E]/20"
         >
           {/* Date */}
           <motion.div

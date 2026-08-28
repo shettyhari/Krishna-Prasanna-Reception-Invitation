@@ -5,6 +5,7 @@ import { LuxuryLocationPin, PeacockFeatherOrnament, LuxuryDivider } from './Orna
 import { Compass, ExternalLink } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { StylizedVenueMap } from './StylizedVenueMap';
+import { AmbientGlow } from './AmbientGlow';
 
 export const VenueSection: React.FC = () => {
   const { t, language } = useLanguage();
@@ -12,8 +13,11 @@ export const VenueSection: React.FC = () => {
   return (
     <section
       id="venue-section"
-      className="relative min-h-screen min-h-[100dvh] snap-start flex flex-col items-center justify-center py-8 sm:py-12 md:py-14 px-4 sm:px-8 md:px-12 bg-[#340C15] text-[#F7F0E5] overflow-hidden border-t border-b border-[#B8892E]/15"
+      className="relative h-screen h-[100dvh] snap-start flex flex-col items-center justify-center py-4 sm:py-6 md:py-8 px-4 sm:px-8 md:px-12 bg-[#340C15] text-[#F7F0E5] overflow-x-hidden overflow-y-auto border-t border-b border-[#B8892E]/15"
     >
+      {/* Background Radial Glow with breathing animation */}
+      <AmbientGlow size={560} />
+
       {/* Decorative Outer Inset Border */}
       <div className="absolute inset-4 sm:inset-8 md:inset-12 border border-[#B8892E]/20 pointer-events-none">
         <div className="absolute inset-1.5 border border-[#B8892E]/10" />
@@ -68,7 +72,7 @@ export const VenueSection: React.FC = () => {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 1.2, delay: 0.4 }}
-          className="space-y-0.5 max-w-md mx-auto text-[#E8D8B5]/90 font-serif-luxury text-base sm:text-lg md:text-xl font-light leading-relaxed my-2"
+          className="space-y-0.5 max-w-md mx-auto text-[#E8D8B5]/90 font-serif-luxury text-base sm:text-lg md:text-xl font-light leading-relaxed my-1.5"
         >
           {weddingConfig.venueAddressLines.map((line, idx) => (
             <p key={idx}>{line}</p>
