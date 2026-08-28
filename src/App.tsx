@@ -10,7 +10,6 @@ import { HeroSection } from './components/HeroSection';
 import { InvitationMessageSection } from './components/InvitationMessageSection';
 import { ReceptionDetailsSection } from './components/ReceptionDetailsSection';
 import { VenueSection } from './components/VenueSection';
-import { LocationQrSection } from './components/LocationQrSection';
 import { LiveStreamSection } from './components/LiveStreamSection';
 import { CoupleStorySection } from './components/CoupleStorySection';
 import { CinematicPhotoSection } from './components/CinematicPhotoSection';
@@ -74,11 +73,6 @@ export default function App() {
         {/* Venue Section */}
         <ScrollReveal yOffset={40} duration={1.1}>
           <VenueSection />
-        </ScrollReveal>
-
-        {/* Location QR Code Section */}
-        <ScrollReveal yOffset={40} duration={1.1}>
-          <LocationQrSection />
         </ScrollReveal>
 
         {/* Reception Live Streaming Section (Virtual Celebration) */}
