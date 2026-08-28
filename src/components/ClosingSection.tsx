@@ -29,7 +29,7 @@ export const ClosingSection: React.FC = () => {
           transition={{ duration: 1 }}
           className="mb-2 sm:mb-3"
         >
-          <RoyalMonogramSeal size={70} initials={weddingConfig.coupleInitials} />
+          <RoyalMonogramSeal size={86} initials={weddingConfig.coupleInitials} />
         </motion.div>
 
         {/* Heading: YOUR PRESENCE IS OUR GREATEST GIFT */}

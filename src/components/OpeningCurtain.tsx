@@ -171,7 +171,7 @@ export const OpeningCurtain: React.FC<OpeningCurtainProps> = ({ onOpen, isOpen }
               {/* Royal Seal Emblem */}
               <div className="relative mb-3">
                 <RoyalMonogramSeal
-                  size={96}
+                  size={112}
                   initials={weddingConfig.coupleInitials}
                   interactive={true}
                   className="animate-gentle-float drop-shadow-[0_8px_24px_rgba(184,137,46,0.25)]"

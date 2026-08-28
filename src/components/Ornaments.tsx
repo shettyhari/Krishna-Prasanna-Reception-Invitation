@@ -211,13 +211,22 @@ export const RoyalMonogramSeal: React.FC<{
 
     {/* Center Typography Monogram */}
     <div className="absolute inset-0 flex flex-col items-center justify-center pointer-events-none">
-      <span className="font-cinzel text-xs tracking-[0.25em] text-[#D4AF37]/75 mb-0.5">
+      <span
+        className="font-cinzel tracking-[0.25em] text-[#D4AF37]/75 mb-0.5"
+        style={{ fontSize: size * 0.09 }}
+      >
         ✦
       </span>
-      <span className="font-serif-luxury font-medium text-2xl tracking-[0.15em] text-gold-gradient drop-shadow-sm">
+      <span
+        className="font-serif-luxury font-medium tracking-[0.03em] text-gold-gradient drop-shadow-sm"
+        style={{ fontSize: size * 0.185 }}
+      >
         {initials}
       </span>
-      <span className="font-sans-clean text-[9px] tracking-[0.3em] uppercase text-[#E8D8B5]/80 mt-0.5">
+      <span
+        className="font-sans-clean tracking-[0.3em] uppercase text-[#E8D8B5]/80 mt-0.5"
+        style={{ fontSize: size * 0.07 }}
+      >
         2026
       </span>
     </div>

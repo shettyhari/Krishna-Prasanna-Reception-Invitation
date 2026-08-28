@@ -38,7 +38,7 @@ export const ReceptionDetailsSection: React.FC = () => {
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
             className="absolute inset-0 rounded-full bg-[#B8892E]/20 blur-md pointer-events-none"
           />
-          <RoyalMonogramSeal size={88} initials={weddingConfig.coupleInitials} interactive={true} />
+          <RoyalMonogramSeal size={104} initials={weddingConfig.coupleInitials} interactive={true} />
         </motion.div>
 
         {/* Small Label */}
