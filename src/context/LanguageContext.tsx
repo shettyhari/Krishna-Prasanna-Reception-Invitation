@@ -147,7 +147,7 @@ export interface Translations {
 
 export const translations: Record<Language, Translations> = {
   en: {
-    curtainTitle: 'Royal Reception',
+    curtainTitle: 'Reception Invitation',
     curtainSub: 'An Auspicious Union',
     openInvitationBtn: 'Open Invitation',
     skipBtn: 'Enter',
