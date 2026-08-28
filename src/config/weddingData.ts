@@ -73,8 +73,8 @@ export const weddingConfig: WeddingData = {
   // Live Streaming Configuration
   liveStreamConfig: {
     enabled: true,
-    streamUrl: 'https://www.youtube.com',
-    youtubeVideoId: '',
+    streamUrl: 'https://www.youtube.com/live/VUhayH_ko6w?si=uSeV2d-ihpWzwwtu',
+    youtubeVideoId: 'VUhayH_ko6w',
     broadcastTime: 'Sunday, 30 August 2026 • From 6:00 PM IST'
   },
 
